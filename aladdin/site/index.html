@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<title>אלאדין והמנורה: הסיפור</title>
+<meta name="claude:search" content="שיעור סיפור אינטראקטיבי בעברית על אלאדין והמנורה, לפי אלף לילה ולילה. מצגת לכיתה עם שיר פתיחה, הכרת הדמויות, אחת עשרה תחנות סיפור מונפשות עם קריינות, עצירות ושאלות עם תשובות לבחירה. איור שטוח וצבעוני, כפתורים גדולים למקרן ולאייפד. Aladdin story lesson, animated storybook with narration and quiz stops.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@700&family=Rubik:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <header id="top">
+    <div id="chips"></div>
+    <div id="count" dir="ltr"></div>
+    <button id="mute" class="tb" aria-label="קריינות פועלת או כבויה">🔊</button>
+  </header>
+  <div id="bar"><i></i></div>
+  <main id="main"></main>
+  <footer id="bot">
+    <button id="prev" class="nav">→ הקודם</button>
+    <div id="stamp">© כל הזכויות שמורות לרועי גולדפדר</div>
+    <button id="next" class="nav">הבא ←</button>
+  </footer>
+</div>
+<audio id="vo" preload="auto"></audio>
+<audio id="song" preload="auto" src="audio/song.mp3"></audio>
+<script src="content.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
